@@ -4,91 +4,22 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://www.google.com https://www.google.com.br; connect-src 'self' https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://ad.doubleclick.net https://www.google.com https://www.google.com.br; frame-src https://www.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="stylesheet" href="/assets/privacy.css">
+<link rel="stylesheet" href="/assets/privacy.css?v=2">
 <script defer src="/assets/privacy.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wallbox: falhas BYD, GWM, Duosida, WEG e Intelbras</title>
-<meta name="description" content="Consulte luzes e códigos de falha de wallbox BYD, GWM, Zhida, Duosida, WEG e Intelbras. Tabelas por modelo, fontes oficiais e orientação para avaliação.">
+<title>Wallbox não liga ou não carrega? Veja o que a luz indica</title>
+<meta name="description" content="Wallbox BYD, GWM, WEG, Intelbras ou Duosida não liga ou não carrega? Veja o significado das luzes e códigos por modelo e quando pedir conserto.">
 <link rel="canonical" href="https://eletronicar.com.br/wallbox-nao-liga/">
 <meta property="og:title" content="Wallbox: luzes e códigos de falha por modelo">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://eletronicar.com.br/assets/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="pt_BR">
-<meta name="theme-color" content="#0b1f2a">
+<meta name="theme-color" content="#10291f">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Luz vermelha significa placa queimada?","acceptedAnswer":{"@type":"Answer","text":"Não. É uma sinalização que precisa ser interpretada pelo manual do modelo. O diagnóstico deve distinguir instalação elétrica, comunicação com o veículo, cabo e defeito interno antes de indicar uma peça."}},{"@type":"Question","name":"O wallbox ligado pode estar esperando o cartão?","acceptedAnswer":{"@type":"Answer","text":"Se o equipamento estiver configurado para autenticação, a autorização faz parte do início da recarga. Confira essa configuração no manual do seu modelo. A ausência de carga, isoladamente, não comprova defeito."}},{"@type":"Question","name":"Posso reiniciar qualquer wallbox desligando o disjuntor?","acceptedAnswer":{"@type":"Answer","text":"Não use um procedimento genérico. Consulte o manual do aparelho e encerre a carga pelo método previsto antes de qualquer reinício. Se a proteção desarma ou há sinais de dano, interrompa o uso e procure avaliação."}},{"@type":"Question","name":"O que conferir no carro sem abrir o carregador?","acceptedAnswer":{"@type":"Answer","text":"Consulte no painel ou aplicativo do veículo o estado da carga, os avisos e eventual programação de horário. Observe se o conector está corretamente encaixado, sem forçar ou tocar nos contatos. Siga o manual do veículo."}},{"@type":"Question","name":"Quais informações enviar para avaliação?","acceptedAnswer":{"@type":"Answer","text":"Envie o modelo do wallbox, o modelo do veículo, a descrição do sintoma e um vídeo das luzes. Informe se o problema começou após instalação, queda de energia ou mudança de configuração. Evite publicar endereço, placa do carro e número de série em comentários públicos."}}]}</script>
-<style>
-:root{--bg:#ffffff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--soft:#f1f5f9;--dark:#0b1f2a;--dark2:#12303f;--green:#16a34a;--green-d:#15803d;--accent:#22c55e}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header.top{position:sticky;top:0;z-index:10;background:rgba(11,31,42,.96);backdrop-filter:blur(6px);color:#fff}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;text-decoration:none;letter-spacing:-.01em}
-.brand svg{width:30px;height:30px}
-.nav a{color:#cbd5e1;text-decoration:none;margin-left:22px;font-size:.95rem}
-.nav a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:12px;font-size:1.05rem;transition:background .15s,transform .15s;box-shadow:0 6px 20px rgba(22,163,74,.3)}
-.btn:hover{background:var(--green-d);transform:translateY(-1px)}
-.btn svg{width:22px;height:22px}
-.btn.sm{padding:9px 16px;font-size:.92rem;box-shadow:none}
-.hero{background:radial-gradient(1200px 500px at 85% -10%,#1d4b5f 0,transparent 60%),linear-gradient(160deg,var(--dark) 0,var(--dark2) 100%);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
-.tag{display:inline-block;background:rgba(34,197,94,.15);color:#86efac;border:1px solid rgba(34,197,94,.35);padding:5px 12px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:18px}
-.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:0 0 18px;letter-spacing:-.025em}
-.hero h1 span{color:var(--accent)}
-.hero p.lead{font-size:1.15rem;color:#cbd5e1;max-width:560px;margin:0 0 30px}
-.hero .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:26px;color:#94a3b8;font-size:.93rem}
-.hero .meta div{display:flex;align-items:center;gap:7px}
-.hero .meta svg{width:18px;height:18px;color:var(--accent)}
-.charger{justify-self:center;width:100%;max-width:300px}
-section{padding:76px 0}
-section.alt{background:var(--soft)}
-h2{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.02em;margin:0 0 10px;line-height:1.2}
-.sub{color:var(--muted);margin:0 0 40px;max-width:640px;font-size:1.05rem}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;transition:box-shadow .2s,transform .2s}
-.card:hover{box-shadow:0 12px 30px rgba(15,23,42,.08);transform:translateY(-2px)}
-.ico{width:48px;height:48px;border-radius:12px;background:#dcfce7;color:var(--green-d);display:grid;place-items:center;margin-bottom:16px}
-.ico svg{width:26px;height:26px}
-.card h3{margin:0 0 8px;font-size:1.15rem}
-.card p{margin:0;color:var(--muted)}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.step{position:relative;padding:28px;border-radius:16px;background:#fff;border:1px solid var(--line)}
-.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--dark);color:#fff;font-weight:800;margin-bottom:14px}
-.step h3{margin:0 0 6px;font-size:1.1rem}
-.step p{margin:0;color:var(--muted)}
-.brands{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.brands span{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 18px;font-weight:600;color:#334155}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-.check{list-style:none;padding:0;margin:0}
-.check li{display:flex;gap:12px;margin:0 0 14px;color:#334155}
-.check svg{flex:none;width:22px;height:22px;color:var(--green);margin-top:2px}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
-.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
-.faq summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--green)}
-.faq details[open] summary::after{content:"–"}
-.faq p{margin:12px 0 0;color:var(--muted)}
-.cta{background:linear-gradient(135deg,var(--dark),var(--dark2));color:#fff;border-radius:22px;padding:52px 40px;text-align:center}
-.cta h2{color:#fff}
-.cta p{color:#cbd5e1;margin:0 auto 28px;max-width:560px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
-.info{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
-.info div{display:flex;gap:12px;margin-bottom:16px}
-.info svg{flex:none;width:22px;height:22px;color:var(--green-d);margin-top:3px}
-.info b{display:block}
-.map{border:0;width:100%;height:100%;min-height:280px;border-radius:16px}
-footer{background:var(--dark);color:#94a3b8;padding:34px 0;font-size:.88rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
-footer p{margin:0;max-width:620px}
-.float{position:fixed;right:18px;bottom:18px;z-index:20;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.float svg{width:32px;height:32px;color:#fff}
-@media (max-width:860px){
- .hero{padding:56px 0 64px}.hero .wrap,.split,.contact{grid-template-columns:1fr}
- .charger{display:none}.grid3,.steps{grid-template-columns:1fr}.nav a:not(.btn){display:none}
- section{padding:56px 0}.cta{padding:40px 22px}
-}
-section[id]{scroll-margin-top:80px}.table-scroll{overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:12px;background:#fff}table{width:100%;border-collapse:collapse;min-width:300px;text-align:left}caption{text-align:left;padding:16px;font-weight:700}th,td{padding:14px 16px;border-top:1px solid var(--line);vertical-align:top}th{background:var(--dark);color:#fff}.source{font-size:.9rem;color:var(--muted)}.source a{text-decoration:underline}main nav a{display:inline-block;margin:4px 8px 4px 0;text-underline-offset:3px}.hero time{white-space:nowrap}</style>
+<link rel="stylesheet" href="/assets/site.css?v=2">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute">
@@ -98,24 +29,26 @@ section[id]{scroll-margin-top:80px}.table-scroll{overflow-x:auto;margin:24px 0;b
  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
 </svg>
+<div class="topbar"><div class="wrap"><span>Rua João Pessoa, 557, São João da Boa Vista – SP · Seg. a sex. 8h às 18h, sáb. 8h às 12h</span><span>WhatsApp <a class="wa-link" href="https://wa.me/5519983419373">(19) 98341-9373</a></span></div></div>
 <header class="top"><div class="wrap">
- <a class="brand" href="/"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#12303f"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#22c55e"/></svg>Eletronicar</a>
- <nav class="nav"><a href="/">Início</a><a class="btn sm wa-link" href="https://wa.me/5519983419373?text=Ol%C3%A1%2C%20fiz%20as%20verifica%C3%A7%C3%B5es%20e%20meu%20wallbox%20continua%20sem%20carregar.">WhatsApp</a></nav>
+ <a class="brand" href="/"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="5" fill="#13693f"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#fff"/></svg><span>Eletronicar<small>Conserto de wallbox</small></span></a>
+ <nav class="nav" aria-label="Principal"><a href="/#defeitos">Serviços</a><a href="/#marcas">Modelos</a><a href="/envie-seu-wallbox/">Envio pelo correio</a><a href="/#duvidas">Perguntas</a><a href="/#contato">Contato</a><a class="btn sm wa-link" href="https://wa.me/5519983419373?text=Ol%C3%A1%2C%20fiz%20as%20verifica%C3%A7%C3%B5es%20e%20meu%20wallbox%20continua%20sem%20carregar.">WhatsApp</a></nav>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap" style="grid-template-columns:1fr"><div>
  <span class="tag">Guia de operação · wallbox AC</span>
- <h1>Wallbox não liga ou <span>não carrega</span>? Entenda os sinais por modelo</h1>
- <p class="lead">Um carregador que não inicia a recarga pode estar aguardando autorização, ter concluído a carga ou sinalizar uma proteção. Identifique o modelo antes de interpretar a luz: a mesma cor pode significar coisas diferentes.</p>
- <p>Por Eletronicar · Atualizado em <time datetime="2026-11-19">19/11/2026</time></p>
+ <h1>Wallbox não liga ou não carrega? Entenda os sinais por modelo</h1>
+ <p class="lead">Nem sempre é defeito. O wallbox pode estar esperando o cartão, já ter terminado a carga ou ter acionado uma proteção. Veja primeiro qual é o seu modelo, porque a mesma cor de luz muda de sentido de uma marca para outra.</p>
+ <p>Por Eletronicar · Atualizado em <time datetime="2026-12-28">28/12/2026</time></p>
 </div></div></section>
 
 <section><div class="wrap">
  <h2>Comece pela etiqueta e pelo sintoma</h2>
- <p>Fotografe a etiqueta para identificar fabricante e modelo. Grave cerca de 15 segundos do indicador, mostrando a cor, o ritmo das piscadas e se o carro está conectado. Anote também quando o problema começou. Esse registro ajuda a escolher o manual correto e orientar a avaliação.</p>
+ <p>Fotografe a etiqueta para identificar fabricante e modelo. Grave cerca de 15 segundos do indicador, mostrando a cor, o ritmo das piscadas e se o carro está conectado. Anote também quando o problema começou. Com isso dá para achar o manual certo.</p>
  <p><strong>Não abra o wallbox, não toque nos contatos nem faça medições na rede.</strong> Se houver cheiro de queimado, dano no cabo, água no equipamento ou desarme repetido da proteção, interrompa o uso e procure um profissional. Não faça pontes nem desative proteções.</p>
  <nav aria-label="Conteúdo do guia"><a href="#byd">Luzes BYD</a> · <a href="#weg">Luzes WEG</a> · <a href="#gwm-zhida">GWM e Zhida</a> · <a href="#duosida">Códigos Duosida</a> · <a href="#intelbras">Intelbras Home</a> · <a href="#duvidas">Dúvidas frequentes</a> · <a href="#avaliacao">Solicitar avaliação</a></nav>
+ <p>Vá direto ao sinal: <a href="/wallbox-piscando-vermelho/">wallbox piscando vermelho</a> · <a href="/wallbox-piscando-amarelo/">wallbox piscando amarelo</a>.</p>
 </div></section>
 
 <section class="alt" id="byd"><div class="wrap">
@@ -133,9 +66,12 @@ section[id]{scroll-margin-top:80px}.table-scroll{overflow-x:auto;margin:24px 0;b
  <tr><td>Vermelho fixo</td><td>Anormalidade no sinal CP, de controle da recarga.</td></tr>
  <tr><td>Vermelho/amarelo alternados, a cada 3 segundos</td><td>Indicação de terra desconectado.</td></tr>
  <tr><td>Vermelho/amarelo alternados, a cada segundo</td><td>Parada de emergência acionada.</td></tr>
+ <tr><td>Vermelho/amarelo alternados, a cada 2 segundos</td><td>Relé com contatos colados (“sinterização de relés” no manual).</td></tr>
+ <tr><td>Vermelho/amarelo alternados, a cada 4 segundos</td><td>Proteção contra tensão alta na rede.</td></tr>
  </tbody></table></div>
  <p class="source">Fonte: <a href="https://bydenergia.com/wp-content/uploads/2026/08/Manual_Carregador_Wallbox_BYD.pdf#page=20">BYD Energia · Manual de Instruções do Carregador Wallbox BYD</a>, pp. impressas 19–20 (PDF 20–21), tabela de indicadores. Versão disponível na central oficial consultada em 19/11/2026; o documento não apresenta revisão claramente identificada.</p>
- <p>O indicador aponta um estado, não identifica sozinho o componente defeituoso. Registre o padrão e solicite avaliação se o sinal de proteção persistir.</p>
+ <p>A luz mostra o estado do wallbox, não qual peça queimou. Se o aviso continuar, grave um vídeo e fale com a gente.</p>
+<p><a href="/conserto-wallbox-byd-eva007ki/">Conserto de BYD EVA007KI</a></p>
 </div></section>
 
 <section id="weg"><div class="wrap">
@@ -162,7 +98,8 @@ section[id]{scroll-margin-top:80px}.table-scroll{overflow-x:auto;margin:24px 0;b
 <div class="table-scroll" role="region" aria-label="Resumo comparativo dos avisos vermelhos" tabindex="0"><table><caption>Resumo comparativo dos avisos vermelhos</caption><thead><tr><th scope="col">GWM: piscadas</th><th scope="col">Zhida: piscadas</th><th scope="col">Indicação descrita</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>Detecção de corrente de fuga.</td></tr><tr><td>2</td><td>2</td><td>Anormalidade de comunicação pelo sinal CP.</td></tr><tr><td>3</td><td>3</td><td>Tensão acima da faixa permitida.</td></tr><tr><td>4</td><td>4</td><td>Tensão abaixo da faixa permitida.</td></tr><tr><td>5</td><td>5</td><td>Corrente acima do limite.</td></tr><tr><td>6</td><td>Não listado</td><td>Problema detectado no aterramento, segundo o manual GWM.</td></tr><tr><td>7</td><td>7</td><td>Parada de emergência acionada.</td></tr><tr><td>8</td><td>8</td><td>Indicação de curto no circuito.</td></tr><tr><td>9</td><td>9</td><td>Temperatura acima do limite.</td></tr><tr><td>10</td><td>10</td><td>Anormalidade na leitura de temperatura.</td></tr><tr><td>11</td><td>11</td><td>Problema identificado na medição de energia.</td></tr><tr><td>12</td><td>12</td><td>Teste interno da proteção de fuga não aprovado.</td></tr><tr><td>13</td><td>13</td><td>Indicação de contato do relé soldado/travado.</td></tr></tbody></table></div>
 <p>O código 6 aparece no documento GWM, mas não está listado no manual Zhida consultado. Não atribua uma causa por comparação com outra versão.</p>
 <p class="source">Fontes: <a href="https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/service/manuais/manuais/manual-carregador-gwm-modelo-g-series.pdf#page=31">GWM — Manual Série G</a>, p. impressa 29 (PDF 31); <a href="https://bydenergia.com/wp-content/uploads/2026/08/Manual_Carregador_Zhida.pdf#page=10">Zhida — Manual do Usuário</a>, p. impressa 8 (PDF 10). Arquivos oficiais consultados em 19/11/2026; revisão não claramente identificada.</p>
-<p>Fotografe a etiqueta e registre o aviso antes de pedir avaliação. Um código aponta a condição detectada, não prova a peça defeituosa.</p>
+<p>Fotografe a etiqueta e grave o aviso antes de falar com a gente. O código mostra o que o wallbox percebeu, não qual peça queimou.</p>
+<p><a href="/conserto-wallbox-gwm-zda4/">Conserto de GWM ZDA4 (Zeeda)</a></p>
 </div></section>
 <section id="duosida"><div class="wrap">
 <h2>Duosida SES-32: códigos de falha na tela</h2>
@@ -171,6 +108,7 @@ section[id]{scroll-margin-top:80px}.table-scroll{overflow-x:auto;margin:24px 0;b
 <p>O manual marca alguns itens como reservados ou sem função, incluindo 0x00010002 e 0x00010005. Esses itens não confirmam uma proteção disponível na sua unidade. A tradução do ritmo das luzes também é ambígua; por isso priorizamos o código da tela.</p>
 <p class="source">Fonte: <a href="https://bydenergia.com/wp-content/uploads/2026/08/Manual_Carregador_DUOSIDA_CA.pdf#page=20">Duosida — Manual de Instruções do Carregador de CA</a>, pp. 20–21 do PDF, tabelas de avarias. Consulta em 19/11/2026.</p>
 <p>Envie uma foto da tela junto com a etiqueta para que a avaliação considere a versão correta.</p>
+<p><a href="/conserto-wallbox-duosida-ses-32/">Conserto de Duosida SES-32</a></p>
 </div></section>
 <section class="alt" id="intelbras"><div class="wrap">
 <h2>Intelbras EVE 0074H Home: luzes e sintomas</h2>
@@ -178,6 +116,7 @@ section[id]{scroll-margin-top:80px}.table-scroll{overflow-x:auto;margin:24px 0;b
 <div class="table-scroll" role="region" aria-label="Estados do LED frontal EVE 0074H" tabindex="0"><table><caption>Estados do LED frontal EVE 0074H</caption><thead><tr><th scope="col">Sinal observado</th><th scope="col">Estado descrito</th></tr></thead><tbody><tr><td>Verde: acende 1 s e apaga 3 s</td><td>Ligado, em espera, sem veículo conectado.</td></tr><tr><td>Amarelo: acende 1 s e apaga 1 s</td><td>Conectado ao veículo, preparado para iniciar.</td></tr><tr><td>Amarelo: acende 0,5 s e apaga 0,5 s</td><td>Leitura do cartão autorizada.</td></tr><tr><td>Verde: acende 1 s e apaga 1 s</td><td>Recarga em andamento.</td></tr><tr><td>Vermelho fixo ou piscando</td><td>Condição de erro; conferir sintomas abaixo.</td></tr></tbody></table></div><div class="table-scroll" role="region" aria-label="Sintomas abordados nas dúvidas frequentes" tabindex="0"><table><caption>Sintomas abordados nas dúvidas frequentes</caption><thead><tr><th scope="col">Sintoma</th><th scope="col">O que o manual aponta</th></tr></thead><tbody><tr><td>LED frontal apagado</td><td>Alimentação e tensão da versão precisam ser verificadas por profissional.</td></tr><tr><td>Vermelho no painel</td><td>O FAQ orienta verificar se a parada de emergência foi acionada.</td></tr><tr><td>Não inicia, ou inicia e para</td><td>Conferir modo RFID/Plug&amp;Play, limite de carga e programação do veículo.</td></tr><tr><td>Vermelho piscando</td><td>O FAQ cita anormalidade da rede ou possível fuga; não determina uma causa única.</td></tr></tbody></table></div>
 <p>O manual não fornece uma correspondência entre número de piscadas vermelhas e peça defeituosa. Não aplique os números do GWM a este modelo.</p>
 <p class="source">Fontes Intelbras: <a href="https://backend.intelbras.com/sites/default/files/2026-10/Manual_EVE_0074H_01-26_site_0.pdf#page=7">Manual EVE 0074H 01/26</a> e <a href="https://backend.intelbras.com/sites/default/files/2023-07/Manual_EVE_0074H_02-23.pdf#page=7">Manual EVE 0074H 02/23</a>, §2.2, p. 7, e dúvidas frequentes, p. 17. Consulta em 19/11/2026.</p>
+<p><a href="/conserto-carregador-intelbras-eve-0074h/">Conserto de Intelbras EVE 0074H</a></p>
 </div></section>
 <section class="alt" id="duvidas"><div class="wrap faq">
  <h2>Dúvidas antes de pedir o conserto</h2>
@@ -190,15 +129,19 @@ section[id]{scroll-margin-top:80px}.table-scroll{overflow-x:auto;margin:24px 0;b
 
 <section id="avaliacao"><div class="wrap"><div class="cta">
  <h2>Precisa avaliar o seu wallbox?</h2>
- <p>A Eletronicar atende na loja em São João da Boa Vista, SP. Recebemos pedidos de avaliação de wallbox AC BYD, GWM/Zeeda/Zhida, Duosida, WEG WEMOB WALL e Intelbras Home, conforme o modelo. Avaliamos o equipamento e apresentamos o orçamento antes do reparo. A necessidade e a viabilidade do conserto dependem do diagnóstico.</p>
+ <p>A Eletronicar atende na loja em São João da Boa Vista, SP. Consertamos wallbox BYD, GWM/Zeeda/Zhida, Duosida, WEG WEMOB WALL e Intelbras Home, em modelos compatíveis. Testamos na bancada e passamos o valor antes do conserto. Mora longe? <a href="/envie-seu-wallbox/">Mande pelo correio</a>. O orçamento é gratuito.</p>
  <a class="btn wa-link" href="https://wa.me/5519983419373?text=Ol%C3%A1%2C%20quero%20avaliar%20meu%20wallbox.%20Vou%20enviar%20o%20modelo%20e%20o%20sintoma."><svg><use href="#wa"/></svg>Enviar modelo e sintoma</a>
 </div></div></section>
 </main>
 
 <footer><div class="wrap">
- <p><b style="color:#fff">Eletronicar</b> · CNPJ 32.215.005/0001-28 · Rua João Pessoa, 557 – Vila Oriental, São João da Boa Vista – SP</p>
- <p>Serviço independente, sem vínculo com os fabricantes; as marcas são citadas só para identificar os equipamentos.</p>
-</div><div class="privacy-footer"><a href="/privacidade/">Privacidade</a><button type="button" data-privacy-open>Preferências de privacidade</button><span id="privacy-status" role="status"></span></div></footer>
+ <div class="colunas">
+  <div><b>Eletronicar</b><p>Conserto de wallbox e carregador portátil de carro elétrico.</p><p>Rua João Pessoa, 557 – Vila Oriental<br>São João da Boa Vista – SP, 13870-676</p><p>Segunda a sexta, 8h às 18h<br>Sábado, 8h às 12h</p><p><a class="wa-link" href="https://wa.me/5519983419373">WhatsApp (19) 98341-9373</a><br><a href="mailto:eletronicarautomotiva@gmail.com">eletronicarautomotiva@gmail.com</a></p></div>
+  <div><b>Modelos</b><ul><li><a href="/conserto-wallbox-byd-eva007ki/">BYD EVA007KI</a></li><li><a href="/conserto-wallbox-gwm-zda4/">GWM ZDA4 (Zeeda)</a></li><li><a href="/conserto-wallbox-duosida-ses-32/">Duosida SES-32</a></li><li><a href="/conserto-carregador-intelbras-eve-0074h/">Intelbras EVE 0074H</a></li><li><a href="/carregador-portatil-nao-carrega/">Carregador portátil</a></li></ul></div>
+  <div><b>Ajuda</b><ul><li><a href="/envie-seu-wallbox/">Envio pelo correio</a></li><li><a href="/condicoes/">Condições do serviço</a></li><li><a href="/atualizacao-wallbox-byd/">Atualização de wallbox BYD</a></li><li><a href="/wallbox-nao-liga/">Luzes e códigos por marca</a></li><li><a href="/wallbox-piscando-vermelho/">Piscando vermelho</a></li><li><a href="/wallbox-piscando-amarelo/">Piscando amarelo</a></li><li><a href="/conserto-wallbox-sao-joao-da-boa-vista/">São João e região</a></li></ul></div>
+ </div>
+ <div class="legal"><p>32.215.005 THIAGO BONARETTI SOARES COELHO DOURADO · CNPJ 32.215.005/0001-28</p><p>Serviço independente, sem vínculo com os fabricantes; as marcas são citadas só para identificar os equipamentos.</p><div class="privacy-footer"><a href="/privacidade/">Privacidade</a><button type="button" data-privacy-open>Preferências de privacidade</button><span id="privacy-status" role="status"></span></div></div>
+</div></footer>
 
 <a class="float wa-link" href="https://wa.me/5519983419373?text=Ol%C3%A1%2C%20meu%20wallbox%20est%C3%A1%20com%20defeito." aria-label="Chamar no WhatsApp"><svg><use href="#wa"/></svg></a>
 
