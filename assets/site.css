@@ -127,3 +127,11 @@ footer a:hover{text-decoration:underline}
  .cta{padding:28px 22px}
 }
 @media(max-width:560px){.steps.linha,.servicos{grid-template-columns:1fr}.steps.linha{gap:0}.steps.linha .step{padding:0 0 22px 50px}.fatos dl>div{padding:14px 14px}}
+@media(max-width:560px){
+ .acoes{display:flex;flex-direction:column;gap:12px}.acoes .btn{width:100%;margin:0}
+ .foto figcaption{display:none}
+ .fatos dl>div dt{font-size:1rem}.fatos dl>div dd{font-size:.9rem}
+ th,td{padding:10px 10px;font-size:.95rem}table{min-width:0}
+ .nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+ body{padding-bottom:76px}
+}
