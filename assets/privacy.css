@@ -5,10 +5,10 @@
 .privacy-actions{display:flex;gap:12px;flex-wrap:wrap}
 .privacy-panel button,.map-placeholder button{background:#1d2321;color:#fff;border:1px solid #1d2321;border-radius:5px;padding:9px 14px;font:600 .95rem system-ui,sans-serif;cursor:pointer}
 .privacy-panel a{color:#0b1f2a;text-decoration:underline}
-.privacy-footer{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.privacy-footer{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:12px}
 .privacy-footer a,.privacy-footer button{color:inherit;text-decoration:underline}
 .privacy-footer button{background:none;border:0;padding:0;font:inherit;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid #15803d;outline-offset:4px}
-.map-placeholder{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;border:1px solid #d9d6cd;border-radius:5px;padding:24px;min-height:220px;background:#f1eee5;color:#1d2321}
+.map-placeholder{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;border:1px solid #dbe1de;border-radius:5px;padding:24px;min-height:220px;background:#f3f6f4;color:#1d2321}
 @media(max-width:600px){.privacy-panel{padding:12px 14px;bottom:8px;left:8px;right:8px}.privacy-actions button{flex:1 1 130px}.float{bottom:20px}}
 @media(min-width:601px){.privacy-panel{left:auto;right:92px}}
