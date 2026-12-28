@@ -1,0 +1,74 @@
+/* Eletronicar: estilo comum a todas as páginas */
+:root{--ink:#1d2321;--muted:#56605c;--line:#d9d6cd;--paper:#fbfaf6;--soft:#f1eee5;--green:#17603f;--green-d:#0f4a30}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--green);text-underline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.3rem;text-decoration:none;color:var(--ink)}
+.brand svg{width:28px;height:28px}
+.nav{display:flex;align-items:center;gap:22px}
+.nav a{color:var(--ink);text-decoration:none;font-size:1rem}
+.nav a:not(.btn):hover{text-decoration:underline}
+.btn,.nav a.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#fff;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:5px;font-size:1.05rem}
+.btn:hover{background:var(--green-d)}
+.btn svg{width:21px;height:21px}
+.btn.sm,.nav a.btn.sm{padding:8px 15px;font-size:.97rem}
+.hero{padding:56px 0 48px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(1.9rem,4.4vw,2.8rem);line-height:1.17;margin:0 0 18px;letter-spacing:-.015em;max-width:20em;text-wrap:balance}
+.hero p{max-width:38em}
+.hero p.lead{font-size:1.15rem;margin:0 0 24px}
+.hero p:last-child{color:var(--muted);font-size:.95rem;margin-bottom:0}
+.tag{display:block;color:var(--muted);margin-bottom:10px;font-size:.97rem}
+section{padding:48px 0}
+section.alt{background:var(--soft)}
+section[id]{scroll-margin-top:20px}
+h2{font-size:clamp(1.4rem,2.8vw,1.8rem);margin:0 0 14px;line-height:1.25;letter-spacing:-.01em}
+h3{font-size:1.1rem;margin:0 0 4px}
+section p,section li{max-width:42em}
+.sub{color:var(--muted);margin:0 0 24px}
+.lista,.grid3{margin:0;border-top:1px solid var(--line)}
+.lista>div,.grid3 .card{display:grid;grid-template-columns:15em 1fr;gap:6px 28px;padding:16px 0;border-bottom:1px solid var(--line)}
+.lista dt{font-weight:600}
+.lista dd,.card p{margin:0}
+.steps{counter-reset:s;margin:0;padding:0}
+.step{counter-increment:s;position:relative;padding:0 0 20px 42px}
+.step::before{content:counter(s) ".";position:absolute;left:0;top:-5px;font-size:1.45rem;font-weight:700;color:var(--green)}
+.step p{margin:0}
+.brands{margin:0 0 16px;max-width:42em}
+.brands span:not(:last-child)::after{content:", "}
+.brands span:last-child::after{content:"."}
+.check{list-style:none;padding:0;margin:0 0 18px}
+.check li{display:flex;gap:12px;margin:0 0 12px}
+.check svg{flex:none;width:20px;height:20px;color:var(--green);margin-top:4px}
+.faq details{border-top:1px solid var(--line);padding:14px 0}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 4px}
+.cta{border-left:4px solid var(--green);padding:4px 0 4px 24px}
+.cta p{margin:0 0 20px}
+.cta p a{color:var(--green)!important}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:36px}
+.info p{margin:0 0 16px}
+.info b{display:block}
+.map{border:0;width:100%;height:100%;min-height:280px}
+.table-scroll{overflow-x:auto;margin:20px 0;border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:300px;text-align:left}
+caption{text-align:left;padding:12px 14px;font-weight:600}
+th,td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+th{background:var(--soft)}
+.source{font-size:.9rem;color:var(--muted)}
+main nav a{display:inline-block;margin:4px 8px 4px 0}
+footer{border-top:1px solid var(--line);color:var(--muted);padding:28px 0 90px;font-size:.92rem}
+footer b{color:var(--ink)!important}
+footer p{margin:0 0 6px}
+footer .privacy-footer{max-width:960px;margin:12px auto 0;padding:0 20px}
+.float{position:fixed;right:18px;bottom:18px;z-index:20;width:56px;height:56px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 2px 8px #0004}
+.float svg{width:30px;height:30px;color:#fff}
+@media(max-width:760px){
+ .nav a:not(.btn){display:none}
+ .hero{padding:36px 0}section{padding:36px 0}
+ .contact,.lista>div,.grid3 .card{grid-template-columns:1fr}
+}
