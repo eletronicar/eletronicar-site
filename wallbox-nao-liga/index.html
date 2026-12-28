@@ -12,6 +12,10 @@
 <link rel="canonical" href="https://eletronicar.com.br/wallbox-nao-liga/">
 <meta property="og:title" content="Wallbox: luzes e códigos de falha por modelo">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://eletronicar.com.br/assets/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#fbfaf6">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Luz vermelha significa placa queimada?","acceptedAnswer":{"@type":"Answer","text":"Não. É uma sinalização que precisa ser interpretada pelo manual do modelo. O diagnóstico deve distinguir instalação elétrica, comunicação com o veículo, cabo e defeito interno antes de indicar uma peça."}},{"@type":"Question","name":"O wallbox ligado pode estar esperando o cartão?","acceptedAnswer":{"@type":"Answer","text":"Se o equipamento estiver configurado para autenticação, a autorização faz parte do início da recarga. Confira essa configuração no manual do seu modelo. A ausência de carga, isoladamente, não comprova defeito."}},{"@type":"Question","name":"Posso reiniciar qualquer wallbox desligando o disjuntor?","acceptedAnswer":{"@type":"Answer","text":"Não use um procedimento genérico. Consulte o manual do aparelho e encerre a carga pelo método previsto antes de qualquer reinício. Se a proteção desarma ou há sinais de dano, interrompa o uso e procure avaliação."}},{"@type":"Question","name":"O que conferir no carro sem abrir o carregador?","acceptedAnswer":{"@type":"Answer","text":"Consulte no painel ou aplicativo do veículo o estado da carga, os avisos e eventual programação de horário. Observe se o conector está corretamente encaixado, sem forçar ou tocar nos contatos. Siga o manual do veículo."}},{"@type":"Question","name":"Quais informações enviar para avaliação?","acceptedAnswer":{"@type":"Answer","text":"Envie o modelo do wallbox, o modelo do veículo, a descrição do sintoma e um vídeo das luzes. Informe se o problema começou após instalação, queda de energia ou mudança de configuração. Evite publicar endereço, placa do carro e número de série em comentários públicos."}}]}</script>
@@ -27,20 +31,20 @@
 </svg>
 <header class="top"><div class="wrap">
  <a class="brand" href="/"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#17603f"/><path d="M18 4 8 18h7l-2 10 11-15h-7z" fill="#fff"/></svg>Eletronicar</a>
- <nav class="nav"><a href="/">Início</a><a class="btn sm wa-link" href="https://wa.me/5519983419373?text=Ol%C3%A1%2C%20fiz%20as%20verifica%C3%A7%C3%B5es%20e%20meu%20wallbox%20continua%20sem%20carregar.">WhatsApp</a></nav>
+ <nav class="nav"><a href="/">Início</a><a href="/envie-seu-wallbox/">Envio pelo correio</a><a class="btn sm wa-link" href="https://wa.me/5519983419373?text=Ol%C3%A1%2C%20fiz%20as%20verifica%C3%A7%C3%B5es%20e%20meu%20wallbox%20continua%20sem%20carregar.">WhatsApp</a></nav>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap" style="grid-template-columns:1fr"><div>
  <span class="tag">Guia de operação · wallbox AC</span>
  <h1>Wallbox não liga ou não carrega? Entenda os sinais por modelo</h1>
- <p class="lead">Um carregador que não inicia a recarga pode estar aguardando autorização, ter concluído a carga ou sinalizar uma proteção. Identifique o modelo antes de interpretar a luz: a mesma cor pode significar coisas diferentes.</p>
+ <p class="lead">Nem sempre é defeito. O wallbox pode estar esperando o cartão, já ter terminado a carga ou ter acionado uma proteção. Veja primeiro qual é o seu modelo, porque a mesma cor de luz muda de sentido de uma marca para outra.</p>
  <p>Por Eletronicar · Atualizado em <time datetime="2026-12-28">28/12/2026</time></p>
 </div></div></section>
 
 <section><div class="wrap">
  <h2>Comece pela etiqueta e pelo sintoma</h2>
- <p>Fotografe a etiqueta para identificar fabricante e modelo. Grave cerca de 15 segundos do indicador, mostrando a cor, o ritmo das piscadas e se o carro está conectado. Anote também quando o problema começou. Esse registro ajuda a escolher o manual correto e orientar a avaliação.</p>
+ <p>Fotografe a etiqueta para identificar fabricante e modelo. Grave cerca de 15 segundos do indicador, mostrando a cor, o ritmo das piscadas e se o carro está conectado. Anote também quando o problema começou. Com isso dá para achar o manual certo.</p>
  <p><strong>Não abra o wallbox, não toque nos contatos nem faça medições na rede.</strong> Se houver cheiro de queimado, dano no cabo, água no equipamento ou desarme repetido da proteção, interrompa o uso e procure um profissional. Não faça pontes nem desative proteções.</p>
  <nav aria-label="Conteúdo do guia"><a href="#byd">Luzes BYD</a> · <a href="#weg">Luzes WEG</a> · <a href="#gwm-zhida">GWM e Zhida</a> · <a href="#duosida">Códigos Duosida</a> · <a href="#intelbras">Intelbras Home</a> · <a href="#duvidas">Dúvidas frequentes</a> · <a href="#avaliacao">Solicitar avaliação</a></nav>
  <p>Vá direto ao sinal: <a href="/wallbox-piscando-vermelho/">wallbox piscando vermelho</a> · <a href="/wallbox-piscando-amarelo/">wallbox piscando amarelo</a>.</p>
@@ -63,7 +67,7 @@
  <tr><td>Vermelho/amarelo alternados, a cada segundo</td><td>Parada de emergência acionada.</td></tr>
  </tbody></table></div>
  <p class="source">Fonte: <a href="https://bydenergia.com/wp-content/uploads/2026/08/Manual_Carregador_Wallbox_BYD.pdf#page=20">BYD Energia · Manual de Instruções do Carregador Wallbox BYD</a>, pp. impressas 19–20 (PDF 20–21), tabela de indicadores. Versão disponível na central oficial consultada em 19/11/2026; o documento não apresenta revisão claramente identificada.</p>
- <p>O indicador aponta um estado, não identifica sozinho o componente defeituoso. Registre o padrão e solicite avaliação se o sinal de proteção persistir.</p>
+ <p>A luz mostra o estado do wallbox, não qual peça queimou. Se o aviso continuar, grave um vídeo e fale com a gente.</p>
 </div></section>
 
 <section id="weg"><div class="wrap">
@@ -90,7 +94,7 @@
 <div class="table-scroll" role="region" aria-label="Resumo comparativo dos avisos vermelhos" tabindex="0"><table><caption>Resumo comparativo dos avisos vermelhos</caption><thead><tr><th scope="col">GWM: piscadas</th><th scope="col">Zhida: piscadas</th><th scope="col">Indicação descrita</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>Detecção de corrente de fuga.</td></tr><tr><td>2</td><td>2</td><td>Anormalidade de comunicação pelo sinal CP.</td></tr><tr><td>3</td><td>3</td><td>Tensão acima da faixa permitida.</td></tr><tr><td>4</td><td>4</td><td>Tensão abaixo da faixa permitida.</td></tr><tr><td>5</td><td>5</td><td>Corrente acima do limite.</td></tr><tr><td>6</td><td>Não listado</td><td>Problema detectado no aterramento, segundo o manual GWM.</td></tr><tr><td>7</td><td>7</td><td>Parada de emergência acionada.</td></tr><tr><td>8</td><td>8</td><td>Indicação de curto no circuito.</td></tr><tr><td>9</td><td>9</td><td>Temperatura acima do limite.</td></tr><tr><td>10</td><td>10</td><td>Anormalidade na leitura de temperatura.</td></tr><tr><td>11</td><td>11</td><td>Problema identificado na medição de energia.</td></tr><tr><td>12</td><td>12</td><td>Teste interno da proteção de fuga não aprovado.</td></tr><tr><td>13</td><td>13</td><td>Indicação de contato do relé soldado/travado.</td></tr></tbody></table></div>
 <p>O código 6 aparece no documento GWM, mas não está listado no manual Zhida consultado. Não atribua uma causa por comparação com outra versão.</p>
 <p class="source">Fontes: <a href="https://www.gwmmotors.com.br/content/dam/gwm/pages/br/pt/service/manuais/manuais/manual-carregador-gwm-modelo-g-series.pdf#page=31">GWM — Manual Série G</a>, p. impressa 29 (PDF 31); <a href="https://bydenergia.com/wp-content/uploads/2026/08/Manual_Carregador_Zhida.pdf#page=10">Zhida — Manual do Usuário</a>, p. impressa 8 (PDF 10). Arquivos oficiais consultados em 19/11/2026; revisão não claramente identificada.</p>
-<p>Fotografe a etiqueta e registre o aviso antes de pedir avaliação. Um código aponta a condição detectada, não prova a peça defeituosa.</p>
+<p>Fotografe a etiqueta e grave o aviso antes de falar com a gente. O código mostra o que o wallbox percebeu, não qual peça queimou.</p>
 </div></section>
 <section id="duosida"><div class="wrap">
 <h2>Duosida SES-32: códigos de falha na tela</h2>
@@ -118,7 +122,7 @@
 
 <section id="avaliacao"><div class="wrap"><div class="cta">
  <h2>Precisa avaliar o seu wallbox?</h2>
- <p>A Eletronicar atende na loja em São João da Boa Vista, SP. Recebemos pedidos de avaliação de wallbox AC BYD, GWM/Zeeda/Zhida, Duosida, WEG WEMOB WALL e Intelbras Home, conforme o modelo. Avaliamos o equipamento e apresentamos o orçamento antes do reparo. A necessidade e a viabilidade do conserto dependem do diagnóstico. Mora longe? <a href="/envie-seu-wallbox/">Mande pelo correio</a>. O orçamento é gratuito.</p>
+ <p>A Eletronicar atende na loja em São João da Boa Vista, SP. Consertamos wallbox BYD, GWM/Zeeda/Zhida, Duosida, WEG WEMOB WALL e Intelbras Home, em modelos compatíveis. Testamos na bancada e passamos o valor antes do conserto. Mora longe? <a href="/envie-seu-wallbox/">Mande pelo correio</a>. O orçamento é gratuito.</p>
  <a class="btn wa-link" href="https://wa.me/5519983419373?text=Ol%C3%A1%2C%20quero%20avaliar%20meu%20wallbox.%20Vou%20enviar%20o%20modelo%20e%20o%20sintoma."><svg><use href="#wa"/></svg>Enviar modelo e sintoma</a>
 </div></div></section>
 </main>
